@@ -1,7 +1,7 @@
 package config
 
 import (
-	"os"
+	"io/ioutil"
 
 	"gopkg.in/yaml.v3"
 )
@@ -27,7 +27,7 @@ type DeepSeekConfig struct {
 
 // Load 加载配置文件
 func Load(filePath string) (*Config, error) {
-	data, err := os.ReadFile(filePath)
+	data, err := ioutil.ReadFile(filePath)
 	if err != nil {
 		return nil, err
 	}

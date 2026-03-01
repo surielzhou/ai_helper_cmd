@@ -1,4 +1,4 @@
-package ai_helper
+package ai_helper_cmd
 
 import (
 	"ai_helper_cmd/internal/types"
@@ -9,6 +9,11 @@ import (
 // NewCLI 创建命令行交互实例
 func NewCLI(help AIHelper) *ui.CLI {
 	return ui.NewCLI(help)
+}
+
+// NewGUI 创建图形界面实例
+func NewGUI(help AIHelper) *ui.GUI {
+	return ui.NewGUI(help)
 }
 
 // AIHelper AI助手接口

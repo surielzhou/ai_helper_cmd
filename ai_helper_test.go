@@ -1,4 +1,4 @@
-package ai_helper
+package ai_helper_cmd
 
 import (
 	"testing"

@@ -1,5 +1,5 @@
 module ai_helper_cmd
 
-go 1.20
+go 1.12
 
-require gopkg.in/yaml.v3 v3.0.1
+require fyne.io/fyne/v2 v2.3.0
